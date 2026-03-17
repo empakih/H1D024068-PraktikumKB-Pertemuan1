@@ -17,3 +17,11 @@ for nama, nilai in nilai_mahasiswa:
     
     waktu = datetime.datetime.now()
     print(nama, "-", nilai, "-", status, "-","waktu cek", waktu)
+
+"""
+Struktur kontrol: perulangan for dan percabangan if
+
+Struktur data: list dan tuple
+
+Library: random dan datetime
+"""
